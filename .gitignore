@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+dist/
+build/
+.env
+
+# Go
+go-service/bin/
+go-service/vendor/
+
+# Prisma
+generated/
+
+# OS/IDE
+.DS_Store
+.vscode/
+.idea/
+*.log
